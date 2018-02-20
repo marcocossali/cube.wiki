@@ -24,4 +24,4 @@
 
 Move the board and see the rotation of the cube
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/cube/image/cube.PNG)
+![](https://raw.githubusercontent.com/wiki/marcocossali/cube/image/cube_image.PNG)
