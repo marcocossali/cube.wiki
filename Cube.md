@@ -1,4 +1,7 @@
 # Cube
+## 1.0 Introduction
+
+This demo show the use of the sensors (accelerometer, gyrscope) mounted on the board. In particular the use of the Euler Angles (Yaw, Pitch and Roll) rotates the cube shown on the dislpay.
 
 ## 1.1 Install Qt on the board
 * Open PuTTY and connect the board with IP address
@@ -22,6 +25,7 @@
 
 `# ./cube`
 
-Move the board and see the rotation of the cube
+* Move the board and see the rotation of the cube
+* Tap the cube to calib the value of the angles
 
 ![](https://raw.githubusercontent.com/wiki/marcocossali/cube/image/cube_image.PNG)
